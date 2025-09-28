@@ -1,0 +1,47 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+#game-container {
+    text-align: center;
+}
+#hangman-canvas {
+    border: 2px solid #000;
+    background-color: #fff;
+}
+#word-display {
+    font-size: 2em;
+    letter-spacing: 5px;
+    margin: 20px 0;
+}
+#guessed-letters {
+    font-size: 1.2em;
+    color: #555;
+    margin: 10px 0;
+}
+#message {
+    font-size: 1.5em;
+    color: #d32f2f;
+    margin: 10px 0;
+}
+#remaining-guesses {
+    font-size: 1.2em;
+    margin: 10px 0;
+}
+#new-game {
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+    background-color: #4caf50;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+}
+#new-game:hover {
+    background-color: #45a049;
+}
